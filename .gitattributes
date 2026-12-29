@@ -1,0 +1,7 @@
+# Preserve release manifests, source annotations and raw logs byte for byte.
+* -text
+Annotations/VIA/*.json -diff
+*.log -diff
+*.csv whitespace=cr-at-eol
+*.txt whitespace=cr-at-eol
+Compare.cpp whitespace=cr-at-eol

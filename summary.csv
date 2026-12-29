@@ -1,0 +1,3 @@
+﻿dataset;factor;images;evaluated_images;targets;base_tp;base_fp;base_fn;base_tn;dev_tp;dev_fp;dev_fn;dev_tn;lost_tp;added_tp;removed_fp;added_fp;excluded_images
+BarBeR;2;8748;8122;5327;4237;169;1090;2819;4237;39;1090;2819;0;0;130;0;626
+BarBeR;3;8748;8122;5327;4148;87;1179;2819;4148;31;1179;2819;0;0;56;0;626

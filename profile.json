@@ -1,0 +1,28 @@
+{
+  "name": "ean-upc-values-equivalent-reviewed-coverage-v1",
+  "positions_used": false,
+  "upca_ean13_equivalence": true,
+  "unique_values_per_image": true,
+  "exclusions": "Entire image excluded for unresolved symbology, missing target value, or no regions.",
+  "decoder_options": {
+    "formats": [
+      "EAN13",
+      "EAN8",
+      "UPCA",
+      "UPCE"
+    ],
+    "tryDownscale": true,
+    "downscaleFactor": [
+      2,
+      3
+    ],
+    "other_options": "commit defaults"
+  },
+  "started_utc": "2026-12-29T20:08:53.376056+00:00",
+  "dataset": "BarBeR",
+  "total_images": 8748,
+  "scored_images": 8122,
+  "excluded_images": 626,
+  "distinct_expected_values_per_image_total": 5327,
+  "images_with_remaining_fp": 48
+}

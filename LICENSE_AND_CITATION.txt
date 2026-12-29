@@ -1,0 +1,11 @@
+BarBeR - license and citation
+==============================
+
+License:       https://ditto.ing.unimore.it/barber/license/
+How to cite:   https://ditto.ing.unimore.it/barber/cite/
+BibTeX:        https://ditto.ing.unimore.it/barber/cite/?format=bibtex
+Dataset page:  https://ditto.ing.unimore.it/barber/
+
+These links always lead to the current license and citation for this
+dataset on Ditto. Please read the license before using the data, and
+cite the listed papers in any work that uses it.
